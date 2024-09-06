@@ -15,6 +15,4 @@
 ***
 ***
 
-![giphy (1)](https://github.com/muhamed-hassan/reference-in-chemistry/assets/17825804/4a66c424-5591-4714-9a49-acadae44228c)
-
-![giphy](https://github.com/muhamed-hassan/reference-in-chemistry/assets/17825804/33a3d947-2be0-4f68-9c19-d46232c13f45)
+![1347686](https://github.com/muhamed-hassan/reference-in-chemistry/assets/17825804/bd42a6a0-745e-4c11-b2d2-4de68555465b)
