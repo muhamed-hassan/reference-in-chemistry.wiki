@@ -24,8 +24,6 @@
 ***
 ***
 
-![1347686](https://github.com/muhamed-hassan/reference-in-chemistry/assets/17825804/bd42a6a0-745e-4c11-b2d2-4de68555465b)
-
 ![Chemistry-Lab-Science-90](https://github.com/user-attachments/assets/9f3db439-a360-4150-9794-76d4bb8b6f45)
 
 ![20-common-lab-equipment28129-836x1024](https://github.com/user-attachments/assets/b5ef94af-a472-4187-b71c-1d6913fac880)
