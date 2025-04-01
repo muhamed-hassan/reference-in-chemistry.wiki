@@ -1,10 +1,3 @@
-# **Education phase:** 
-
-[Secondary School](https://en.wikipedia.org/wiki/Secondary_school)
-
-***
-***
-
 ![JXnK7F5CpiPpU64rLa8tUM](https://user-images.githubusercontent.com/17825804/219295197-18d67b5f-e30c-4727-8891-edafbb1b6190.jpg)
 
 ***
