@@ -8,14 +8,9 @@
 ![JXnK7F5CpiPpU64rLa8tUM](https://user-images.githubusercontent.com/17825804/219295197-18d67b5f-e30c-4727-8891-edafbb1b6190.jpg)
 
 ***
-
-# Theories:
-
-[Chemistry](https://en.wikipedia.org/wiki/Chemistry)
-
 ***
 
-# Suggested Reference:
+# Suggested reference in [chemistry](https://en.wikipedia.org/wiki/Chemistry):
 
 [Chemistry](https://drive.google.com/file/d/1BZHMWM0rdy3AZMouRznEqFSP8pbW2T8Q/view?usp=sharing)
 
